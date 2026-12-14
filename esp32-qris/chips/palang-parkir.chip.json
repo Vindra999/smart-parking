@@ -1,0 +1,6 @@
+{
+  "name": "Palang Parkir",
+  "author": "Praktikum Smart Parking",
+  "pins": ["", "", "", "V+", "GND", "PWM"],
+  "display": {"width": 184, "height": 156}
+}
