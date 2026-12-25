@@ -1,2 +1,2 @@
 # smart-parking
-tugas iot 
+tugas pratikum 
